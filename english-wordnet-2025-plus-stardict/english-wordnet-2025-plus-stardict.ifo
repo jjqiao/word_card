@@ -1,0 +1,10 @@
+StarDict's dict ifo file
+version=3.0.0
+bookname=Open English Wordnet 2025+
+wordcount=161875
+idxfilesize=3285512
+sametypesequence=m
+synwordcount=4474
+author=Open English Wordnet
+website=https://github.com/globalwordnet/english-wordnet
+description=Publisher: Open English Wordnet<br>Open English Wordnet, version 2025+ (https://github.com/globalwordnet/english-wordnet)
