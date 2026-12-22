@@ -1,3 +1,4 @@
+说明文件：
 一、english-wordnet-2025-plus-stardict是本地英语字典，提供本地离线查词。
 二、workflow_api.json是调用comfy服务（本机）来生成图片。
 三、使用edit进行命令行编辑。
